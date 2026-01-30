@@ -1,0 +1,20 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "simple-asgi"
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+]
+dynamic = ["version"]
+dependencies = [
+    "pip>=25.0.1",
+    "prettyprinter>=0.18.0",
+    "uvicorn>=0.40.0",
+]
+[tool.maturin]
+features = ["pyo3/extension-module"]
